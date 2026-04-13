@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ariana Luxe Time — Luxury Timepieces</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,600&family=Raleway:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- RESIZE NOTICE -->
+<div id="rNotice"></div>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ld-inner">
+    <div class="ld-logo">
+      <span class="ld-a">ARIANA</span>
+      <div class="ld-rule"></div>
+      <span class="ld-b">LUXE TIME</span>
+    </div>
+    <div class="ld-track"><div class="ld-fill" id="ldFill"></div></div>
+    <p class="ld-tag">Est. 1924 · Geneva, Switzerland</p>
+  </div>
+</div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+  <button class="sb-x" id="sbX">&#x2715;</button>
+  <div class="sb-logo">
+    <span>ARIANA</span>
+    <em>LUXE TIME</em>
+  </div>
+  <nav class="sb-nav">
+    <a href="#hero"    class="sb-a">Home</a>
+    <a href="#about"   class="sb-a">Our Legacy</a>
+    <a href="#coll"    class="sb-a">Collection</a>
+    <a href="#vidsec"  class="sb-a">Craftsmanship</a>
+    <a href="#plsec"   class="sb-a">The Atelier</a>
+    <a href="#favs"    class="sb-a">My Favourites</a>
+    <a href="#contact" class="sb-a">Contact</a>
+  </nav>
+  <div class="sb-foot">
+    <p>Rue du Rhône 78</p>
+    <p>Geneva, Switzerland</p>
+    <p>+41 22 900 1924</p>
+  </div>
+</aside>
+<div class="sb-ov" id="sbOv"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <button class="ham" id="ham">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="#hero" class="nav-logo">ARIANA <em>LUXE TIME</em></a>
+  <div class="nav-r">
+    <a href="#coll"  class="nav-a">Collection</a>
+    <a href="#favs"  class="nav-a nav-fav">
+      Favourites <span class="fav-badge" id="favBadge">0</span>
+    </a>
+  </div>
+</header>
+
+<!-- KB PANEL -->
+<div id="kbPanel">
+  <div class="kbp-h">
+    <span>Keyboard Shortcuts</span>
+    <button id="kbX">&#x2715;</button>
+  </div>
+  <ul>
+    <li><kbd>ESC</kbd>   Close sidebar / modal</li>
+    <li><kbd>M</kbd>     Toggle menu</li>
+    <li><kbd>F</kbd>     Jump to Favourites</li>
+    <li><kbd>C</kbd>     Jump to Collection</li>
+    <li><kbd>Space</kbd> Play / pause video</li>
+    <li><kbd>?</kbd>     This panel</li>
+    <li><kbd>↑</kbd>     Back to top</li>
+  </ul>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero" class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-ov"></div>
+  <div class="hero-content">
+    <p  class="hero-eye rl">Since 1924 · Geneva, Switzerland</p>
+    <h1 class="hero-h1  rl">Time Is<br/><em>An Art</em></h1>
+    <p  class="hero-sub  rl">
+      Handcrafted timepieces for those who measure life<br/>
+      not in hours, but in extraordinary moments.
+    </p>
+    <div class="hero-ctas rl">
+      <a href="#coll"   class="btn-pink">Explore Collection</a>
+      <a href="#vidsec" class="btn-ghost">Watch the Film</a>
+    </div>
+  </div>
+  <div class="hero-scroll" id="heroSc">
+    <span>Scroll</span>
+    <div class="sc-bar"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq-wrap" aria-hidden="true">
+  <div class="mq-track">
+    <span>Haute Horlogerie</span><span class="dot">·</span>
+    <span>Swiss Precision</span><span class="dot">·</span>
+    <span>Timeless Design</span><span class="dot">·</span>
+    <span>Artisan Craft</span><span class="dot">·</span>
+    <span>Exclusive Collection</span><span class="dot">·</span>
+    <span>Haute Horlogerie</span><span class="dot">·</span>
+    <span>Swiss Precision</span><span class="dot">·</span>
+    <span>Timeless Design</span><span class="dot">·</span>
+    <span>Artisan Craft</span><span class="dot">·</span>
+    <span>Exclusive Collection</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about sec-pad">
+  <div class="wrap about-grid">
+    <div class="about-text sr">
+      <span class="eyebrow">Our Legacy</span>
+      <h2>A Century of <em>Perfection</em></h2>
+      <p class="body-txt">Born in the heart of Geneva, Ariana Luxe Time has devoted a century to the singular pursuit of horological perfection. Each watch is a testament to the invisible hours — the meticulous hand-finishing, the painstaking calibration, the devotion of master craftsmen who consider time itself their greatest creation.</p>
+      <p class="body-txt">We do not simply make watches. We architect moments. Every piece carries within it a philosophy: that beauty and precision are not opposing forces, but a single, unified truth.</p>
+      <a href="#coll" class="btn-outline" style="margin-top:24px">Discover More</a>
+    </div>
+    <div class="about-visual sr">
+      <div class="about-frame">
+        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=700&q=80" alt="Craftsman at work" loading="lazy"/>
+        <div class="about-badge">
+          <span class="ab-num">100</span>
+          <span class="ab-lbl">Years of Excellence</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="wrap stats-grid">
+    <div class="stat sr"><span class="stat-n" data-t="47">0</span><span class="stat-l">Countries</span></div>
+    <div class="stat sr"><span class="stat-n" data-t="320">0</span><span class="stat-l">Boutiques</span></div>
+    <div class="stat sr"><span class="stat-n" data-t="2400">0</span><span class="stat-l">Timepieces</span></div>
+    <div class="stat sr"><span class="stat-n" data-t="100">0</span><span class="stat-l">Years Heritage</span></div>
+  </div>
+</div>
+
+<!-- ===== COLLECTION ===== -->
+<section id="coll" class="collection sec-pad">
+  <div class="wrap">
+    <div class="sec-hd sr">
+      <span class="eyebrow">The Collection</span>
+      <h2>Masterworks of <em>Time</em></h2>
+      <p class="sec-desc">Every piece individually numbered, hand-assembled, and certified by our Geneva masters.</p>
+    </div>
+    <div class="filter-row sr" id="filterRow">
+      <button class="f-btn active" data-f="all">All</button>
+      <button class="f-btn" data-f="classic">Classic</button>
+      <button class="f-btn" data-f="sport">Sport</button>
+      <button class="f-btn" data-f="limited">Limited</button>
+      <button class="f-btn" data-f="ladies">Ladies</button>
+    </div>
+    <div class="w-grid" id="wGrid">
+
+      <article class="w-card sr" data-cat="classic">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=600&q=80" alt="Imperiale Noir" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="1">Quick View</button></div>
+          <span class="w-tag">Classic</span>
+        </div>
+        <div class="w-info">
+          <h3>Imperiale Noir</h3>
+          <p class="w-ref">Ref. ALT-001</p>
+          <p class="w-spec">Black PVD · Sapphire crystal · Swiss ETA 2824</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 2,850,000</span>
+            <button class="heart-btn" data-id="1" data-name="Imperiale Noir" data-price="₱ 2,850,000" data-img="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-card sr" data-cat="sport">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=80" alt="Oceanus Pro" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="2">Quick View</button></div>
+          <span class="w-tag">Sport</span>
+        </div>
+        <div class="w-info">
+          <h3>Oceanus Pro</h3>
+          <p class="w-ref">Ref. ALT-002</p>
+          <p class="w-spec">300m resistant · Ceramic bezel · Chronograph</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 1,950,000</span>
+            <button class="heart-btn" data-id="2" data-name="Oceanus Pro" data-price="₱ 1,950,000" data-img="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-card sr" data-cat="limited">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1548171915-e79a380a2a4b?w=600&q=80" alt="Tourbillon Celeste" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="3">Quick View</button></div>
+          <span class="w-tag ltd">Limited</span>
+        </div>
+        <div class="w-info">
+          <h3>Tourbillon Céleste</h3>
+          <p class="w-ref">Ref. ALT-003 · No. 12/50</p>
+          <p class="w-spec">Flying tourbillon · 18k rose gold · Hand-engraved</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 18,500,000</span>
+            <button class="heart-btn" data-id="3" data-name="Tourbillon Céleste" data-price="₱ 18,500,000" data-img="https://images.unsplash.com/photo-1548171915-e79a380a2a4b?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-card sr" data-cat="ladies">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1594534475808-b18acb51e8e5?w=600&q=80" alt="Diamante Rosa" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="4">Quick View</button></div>
+          <span class="w-tag">Ladies</span>
+        </div>
+        <div class="w-info">
+          <h3>Diamante Rosa</h3>
+          <p class="w-ref">Ref. ALT-004</p>
+          <p class="w-spec">112 diamonds · Mother-of-pearl · 18k white gold</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 9,750,000</span>
+            <button class="heart-btn" data-id="4" data-name="Diamante Rosa" data-price="₱ 9,750,000" data-img="https://images.unsplash.com/photo-1594534475808-b18acb51e8e5?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-card sr" data-cat="classic">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?w=600&q=80" alt="Grand Complication" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="5">Quick View</button></div>
+          <span class="w-tag">Classic</span>
+        </div>
+        <div class="w-info">
+          <h3>Grand Complication</h3>
+          <p class="w-ref">Ref. ALT-005</p>
+          <p class="w-spec">Perpetual calendar · Moon phase · Minute repeater</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 12,300,000</span>
+            <button class="heart-btn" data-id="5" data-name="Grand Complication" data-price="₱ 12,300,000" data-img="https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-card sr" data-cat="sport">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600&q=80" alt="Veloce Titanium" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="6">Quick View</button></div>
+          <span class="w-tag">Sport</span>
+        </div>
+        <div class="w-info">
+          <h3>Veloce Titanium</h3>
+          <p class="w-ref">Ref. ALT-006</p>
+          <p class="w-spec">Grade-5 titanium · Tachymeter · 100m resistant</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 3,200,000</span>
+            <button class="heart-btn" data-id="6" data-name="Veloce Titanium" data-price="₱ 3,200,000" data-img="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-card sr" data-cat="limited">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600&q=80" alt="Chronos Noir" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="7">Quick View</button></div>
+          <span class="w-tag ltd">Limited</span>
+        </div>
+        <div class="w-info">
+          <h3>Chronos Noir</h3>
+          <p class="w-ref">Ref. ALT-007 · No. 5/25</p>
+          <p class="w-spec">Black DLC · Onyx dial · In-house movement</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 22,000,000</span>
+            <button class="heart-btn" data-id="7" data-name="Chronos Noir" data-price="₱ 22,000,000" data-img="https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="w-card sr" data-cat="ladies">
+        <div class="w-img">
+          <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600&q=80" alt="Saphir Eternelle" loading="lazy"/>
+          <div class="w-hov"><button class="btn-qv" data-id="8">Quick View</button></div>
+          <span class="w-tag">Ladies</span>
+        </div>
+        <div class="w-info">
+          <h3>Saphir Éternelle</h3>
+          <p class="w-ref">Ref. ALT-008</p>
+          <p class="w-spec">Blue sapphire bezel · Guilloché dial · Quartz</p>
+          <div class="w-foot">
+            <span class="w-price">₱ 6,480,000</span>
+            <button class="heart-btn" data-id="8" data-name="Saphir Éternelle" data-price="₱ 6,480,000" data-img="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600&q=80">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO ===== -->
+<section id="vidsec" class="video-sec sec-pad">
+  <div class="wrap">
+    <div class="sec-hd sr">
+      <span class="eyebrow">The Craftsmanship</span>
+      <h2>Born From <em>Passion</em></h2>
+    </div>
+    <div class="vid-wrap sr">
+      <video id="mainVid" class="main-vid"
+             poster="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1400&q=80"
+             preload="metadata"
+             autoplay
+             muted
+             loop>
+        <source src="video.mp4" type="video/mp4"/>
+      </video>
+      <div class="vid-ctrl" id="vidCtrl">
+        <button class="vc" id="playBtn">
+          <svg id="iPlay"  viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <svg id="iPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+        <div class="vc-bw">
+          <div class="vc-track" id="vcTrack"><div class="vc-fill" id="vcFill"></div></div>
+        </div>
+        <span class="vc-time" id="vcTime">0:00</span>
+        <button class="vc" id="muteBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0014 7.97v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+        </button>
+        <button class="vc" id="fsBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+        </button>
+      </div>
+      <div class="vid-stat" id="vidStat"></div>
+    </div>
+    <p class="vid-note sr">Press <kbd>Space</kbd> to play · hover the video to reveal controls</p>
+  </div>
+</section>
+
+<!-- ===== PARALLAX ===== -->
+<section id="plsec" class="pl-sec">
+  <div class="pl-bg"  id="plBg"></div>
+  <div class="pl-mid" id="plMid"></div>
+  <div class="pl-ov"></div>
+  <div class="pl-content">
+    <span class="eyebrow">The Atelier</span>
+    <h2>Where Time<br/><em>Takes Shape</em></h2>
+    <p>Our Geneva atelier is home to 84 master watchmakers,<br/>each dedicating their life's work to a single pursuit: perfection.</p>
+    <a href="#coll" class="btn-pink" style="margin-top:32px">View Collection</a>
+  </div>
+</section>
+
+<!-- ===== FAVOURITES ===== -->
+<section id="favs" class="favorites sec-pad">
+  <div class="wrap">
+    <div class="sec-hd sr">
+      <span class="eyebrow">My Curated Selection</span>
+      <h2>My <em>Favourites</em></h2>
+      <p class="sec-desc">Your personally curated selection of Ariana Luxe Time pieces.</p>
+    </div>
+    <div class="fav-grid" id="favGrid">
+      <div class="fav-empty" id="favEmpty">
+        <div class="fe-ico">♡</div>
+        <p>Your favourites list is empty.</p>
+        <p>Tap the heart on any watch to save it here.</p>
+        <a href="#coll" class="btn-outline" style="margin-top:16px">Browse Collection</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact sec-pad">
+  <div class="wrap contact-grid">
+    <div class="contact-info sr">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Visit Our <em>Boutique</em></h2>
+      <p class="body-txt">Our private sales advisors are available to guide you through our collection and arrange exclusive viewings at any of our 320 boutiques worldwide.</p>
+      <div class="c-details">
+        <div class="c-row"><span class="c-ico">✦</span><div><strong>Flagship Boutique</strong><p>Rue du Rhône 78, Geneva, CH</p></div></div>
+        <div class="c-row"><span class="c-ico">✦</span><div><strong>Private Sales</strong><p>+41 22 900 1924</p></div></div>
+        <div class="c-row"><span class="c-ico">✦</span><div><strong>Email</strong><p>concierge@arianaluxetime.com</p></div></div>
+      </div>
+    </div>
+    <div class="sr">
+      <form id="cForm" novalidate>
+        <div class="fg">
+          <label for="cN">Full Name *</label>
+          <input type="text"  id="cN"  placeholder="Your full name" required/>
+          <span class="ferr" id="cNerr"></span>
+        </div>
+        <div class="fg">
+          <label for="cE">Email Address *</label>
+          <input type="email" id="cE"  placeholder="your@email.com" required/>
+          <span class="ferr" id="cEerr"></span>
+        </div>
+        <div class="fg">
+          <label for="cP">Phone Number</label>
+          <input type="tel"   id="cP"  placeholder="+63 912 345 6789"/>
+        </div>
+        <div class="fg">
+          <label for="cS">Collection of Interest</label>
+          <select id="cS">
+            <option value="">Select a collection…</option>
+            <option>Classic</option><option>Sport</option>
+            <option>Limited Editions</option><option>Ladies</option>
+            <option>Bespoke Commission</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="cM">Message *</label>
+          <textarea id="cM" rows="4" placeholder="How may we assist you?" required></textarea>
+          <span class="ferr" id="cMerr"></span>
+        </div>
+        <button type="submit" class="btn-pink btn-full">
+          <span id="cBtnTxt">Send Enquiry</span>
+        </button>
+        <div id="cOk" class="form-ok" style="display:none">
+          ✓ &nbsp;Your enquiry has been received. A private advisor will be in touch within 24 hours.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="ft-brand">
+      <span>ARIANA</span>
+      <em>LUXE TIME</em>
+      <p id="ftClock">Est. 1924 · Geneva, Switzerland</p>
+    </div>
+    <div class="ft-links">
+      <a href="#coll">Collection</a>
+      <a href="#about">Our Legacy</a>
+      <a href="#favs">Favourites</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="ft-copy">© 2026 Ariana Luxe Time · All rights reserved · PF 302 – Event Driven Programming</p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-ov" id="modalOv">
+  <div class="modal" id="modal">
+    <button class="modal-x" id="modalX">&#x2715;</button>
+    <div class="modal-bd" id="modalBd"></div>
+  </div>
+</div>
+`
+<!-- SCROLL TOP -->
+<button class="top-btn" id="topBtn">&#x2191;</button>
+
+<script>
+/* ============================================================
+   ARIANA LUXE TIME — EMBEDDED script.js
+   PF 302 – Event Driven Programming
+   All 10 Events fully implemented
+   ============================================================ */
+'use strict';
+
+/* Watch data for modal */
+const WD = {
+  1:{name:'Imperiale Noir',ref:'Ref. ALT-001',cat:'Classic',
+     desc:'The Imperiale Noir is a statement of supreme elegance. Black PVD-coated stainless steel houses a Swiss ETA 2824 movement, with luminescent hands that glow with quiet authority in any light.',
+     img:'https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=900&q=85',price:'₱ 2,850,000',
+     specs:{Case:'42mm Black PVD',Crystal:'Domed Sapphire',Movement:'Swiss ETA 2824-2',Water:'100 metres',Strap:'Alligator Leather',Reserve:'42 hours'}},
+  2:{name:'Oceanus Pro',ref:'Ref. ALT-002',cat:'Sport',
+     desc:'Engineered for the depths. A ceramic bezel, helium escape valve, and chronograph function combined with a dial readable at 300 metres.',
+     img:'https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=900&q=85',price:'₱ 1,950,000',
+     specs:{Case:'44mm Brushed Steel',Crystal:'Anti-reflective Sapphire',Movement:'In-house Cal. 3135',Water:'300 metres',Bracelet:'Oyster Steel',Reserve:'48 hours'}},
+  3:{name:'Tourbillon Céleste',ref:'Ref. ALT-003 · No. 12/50',cat:'Limited Edition',
+     desc:'Only 50 pieces. An 18k rose gold case housing a flying tourbillon, assembled entirely by a single master watchmaker over 14 months.',
+     img:'https://images.unsplash.com/photo-1548171915-e79a380a2a4b?w=900&q=85',price:'₱ 18,500,000',
+     specs:{Case:'40mm 18k Rose Gold',Crystal:'Glareproof Sapphire',Movement:'Hand-wound Tourbillon',Water:'30 metres',Strap:'Bespoke Crocodile',Reserve:'72 hours'}},
+  4:{name:'Diamante Rosa',ref:'Ref. ALT-004',cat:'Ladies',
+     desc:'Set with 112 VVS-grade diamonds. The mother-of-pearl dial shifts between pale rose and ivory — a living canvas in an 18k white gold case.',
+     img:'https://images.unsplash.com/photo-1594534475808-b18acb51e8e5?w=900&q=85',price:'₱ 9,750,000',
+     specs:{Case:'34mm 18k White Gold',Crystal:'Anti-scratch Sapphire',Movement:'Swiss Quartz',Water:'30 metres',Bracelet:'White Gold Mesh',Diamonds:'112 × VVS-grade'}},
+  5:{name:'Grand Complication',ref:'Ref. ALT-005',cat:'Classic',
+     desc:'Perpetual calendar, moon-phase, and minute repeater in perfect harmony. 628 parts, engineered over five years. No adjustment needed until 2100.',
+     img:'https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?w=900&q=85',price:'₱ 12,300,000',
+     specs:{Case:'41mm Platinum',Crystal:'Box-cut Sapphire',Movement:'628-part Calibre',Water:'30 metres',Strap:'Crocodile on Gold',Complications:'Calendar · Moon · Repeater'}},
+  6:{name:'Veloce Titanium',ref:'Ref. ALT-006',cat:'Sport',
+     desc:'56 grams on the wrist. Grade-5 titanium makes it as resilient as it is weightless. Tachymeter scale and chronograph for pure motorsport precision.',
+     img:'https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=900&q=85',price:'₱ 3,200,000',
+     specs:{Case:'43mm Grade-5 Titanium',Crystal:'Domed Sapphire',Movement:'ETA 7750 Chrono',Water:'100 metres',Strap:'Carbon Rubber',Reserve:'44 hours'}},
+  7:{name:'Chronos Noir',ref:'Ref. ALT-007 · No. 5/25',cat:'Limited Edition',
+     desc:'Only 25 numbered examples. DLC coating and an onyx dial — this watch absorbs light. In-house movement through a black-tinted sapphire caseback.',
+     img:'https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=900&q=85',price:'₱ 22,000,000',
+     specs:{Case:'42mm DLC Steel',Crystal:'Black Sapphire',Movement:'In-house ALT-Cal.07',Water:'50 metres',Strap:'Alcantara + DLC',Reserve:'60 hours'}},
+  8:{name:'Saphir Éternelle',ref:'Ref. ALT-008',cat:'Ladies',
+     desc:'32 Madagascan sapphires surround an 18k yellow-gold case. The guilloché dial is hand-engraved in a radial sunburst — a 19th-century technique kept alive in Geneva.',
+     img:'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=900&q=85',price:'₱ 6,480,000',
+     specs:{Case:'33mm 18k Yellow Gold',Crystal:'Anti-reflective Sapphire',Movement:'Swiss Quartz',Water:'30 metres',Strap:'Deep-blue Satin',Bezel:'32 Madagascan Sapphires'}}
+};
+
+/* ── helpers ── */
+const $ = id => document.getElementById(id);
+const qa = s => [...document.querySelectorAll(s)];
+
+/* ============================================================
+   EVENT 6 — PAGE LOAD
+   ============================================================ */
+document.body.style.overflow = 'hidden';
+
+window.addEventListener('load', () => {
+  /* Animate loader fill to 100% */
+  requestAnimationFrame(() => { $('ldFill').style.width = '100%'; });
+
+  /* Hide loader after 2.3s then reveal hero */
+  setTimeout(() => {
+    $('loader').classList.add('out');
+    document.body.style.overflow = '';
+    qa('.rl').forEach(el => el.classList.add('show'));
+  }, 2300);
+
+  /* Init all modules */
+  initCursor();
+  initSidebar();
+  initNavbar();
+  initParallax();
+  initScrollReveal();
+  initStatCounters();
+  initFilter();
+  initFavourites();
+  initVideo();
+  initModal();
+  initForm();
+  initScrollTop();
+  initKeyboard();
+  initWindowResize();
+  initKbPanel();
+  initClock();
+});
+
+/* ============================================================
+   EVENT 7 — HOVER (Custom Cursor)
+   ============================================================ */
+function initCursor() {
+  const dot  = $('cursor');
+  const ring = $('cursor-ring');
+  let mx=0,my=0,rx=0,ry=0;
+
+  document.addEventListener('mousemove', e => {
+    mx=e.clientX; my=e.clientY;
+    dot.style.left=mx+'px'; dot.style.top=my+'px';
+  });
+  (function loop(){
+    rx+=(mx-rx)*.1; ry+=(my-ry)*.1;
+    ring.style.left=rx+'px'; ring.style.top=ry+'px';
+    requestAnimationFrame(loop);
+  })();
+
+  const tgt='a,button,.w-card,.f-btn,.heart-btn,input,select,textarea,.vc-track,.btn-rem,.sb-a';
+  document.addEventListener('mouseover', e=>{
+    if(e.target.matches(tgt)||e.target.closest(tgt)) document.body.classList.add('ch');
+  });
+  document.addEventListener('mouseout', e=>{
+    if(e.target.matches(tgt)||e.target.closest(tgt)) document.body.classList.remove('ch');
+  });
+}
+
+/* ============================================================
+   EVENT 10 — DYNAMIC SIDEBAR
+   ============================================================ */
+function initSidebar() {
+  const sb   = $('sidebar');
+  const ov   = $('sbOv');
+  const ham  = $('ham');
+  const sbX  = $('sbX');
+
+  const open  = ()=>{ sb.classList.add('open'); ov.classList.add('on'); ham.classList.add('open'); document.body.style.overflow='hidden'; };
+  const close = ()=>{ sb.classList.remove('open'); ov.classList.remove('on'); ham.classList.remove('open'); document.body.style.overflow=''; };
+
+  ham.addEventListener('click', ()=> sb.classList.contains('open') ? close() : open());
+  sbX.addEventListener('click', close);
+  ov.addEventListener('click', close);
+  qa('.sb-a').forEach(a=>a.addEventListener('click', close));
+
+  window._sb = { open, close, isOpen:()=>sb.classList.contains('open') };
+}
+
+/* ============================================================
+   EVENT 4 — SCROLL (Navbar + scroll hint)
+   ============================================================ */
+function initNavbar() {
+  const nav = $('navbar');
+  const sc  = $('heroSc');
+  window.addEventListener('scroll', ()=>{
+    nav.classList.toggle('stuck', window.scrollY>55);
+    sc && sc.classList.toggle('gone', window.scrollY>180);
+  },{passive:true});
+}
+
+/* ============================================================
+   EVENT 9 — IMAGE PARALLAX
+   ============================================================ */
+function initParallax() {
+  const hBg = $('heroBg');
+  const pBg = $('plBg');
+  const pMd = $('plMid');
+  window.addEventListener('scroll', ()=>{
+    const y = window.scrollY;
+    if(hBg) hBg.style.transform=`translateY(${y*.38}px)`;
+    const ps = $('plsec');
+    if(ps && pBg){
+      const off=(window.innerHeight-ps.getBoundingClientRect().top)*.24;
+      pBg.style.transform=`translateY(${off}px)`;
+      if(pMd) pMd.style.transform=`translateY(${off*.5}px)`;
+    }
+  },{passive:true});
+}
+
+/* ============================================================
+   EVENT 4 — SCROLL (Scroll-reveal)
+   ============================================================ */
+function initScrollReveal() {
+  const els = qa('.sr');
+  const check = ()=>{ const h=window.innerHeight; els.forEach(el=>{ if(el.getBoundingClientRect().top<h-70) el.classList.add('show'); }); };
+  window.addEventListener('scroll', check, {passive:true});
+  check();
+}
+
+/* ============================================================
+   EVENT 4 — SCROLL (Stat counters)
+   ============================================================ */
+function initStatCounters() {
+  const nums = qa('.stat-n');
+  let done=false;
+  const run=()=>{
+    if(done) return;
+    const strip=document.querySelector('.stats-strip');
+    if(!strip) return;
+    if(strip.getBoundingClientRect().top<window.innerHeight-80){
+      done=true;
+      nums.forEach(el=>{
+        const tgt=+el.dataset.t, step=tgt/(1800/16); let cur=0;
+        const t=setInterval(()=>{ cur+=step; if(cur>=tgt){cur=tgt;clearInterval(t);} el.textContent=Math.floor(cur).toLocaleString(); },16);
+      });
+    }
+  };
+  window.addEventListener('scroll',run,{passive:true});
+}
+
+/* ============================================================
+   EVENT 1 — BUTTON CLICK (Filter)
+   ============================================================ */
+function initFilter() {
+  const btns=qa('.f-btn'); const cards=qa('.w-card');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    const f=b.dataset.f;
+    btns.forEach(x=>x.classList.remove('active')); b.classList.add('active');
+    cards.forEach(c=>{ 
+      if(f==='all'||c.dataset.cat===f){ c.classList.remove('hide'); c.style.animation='none'; void c.offsetWidth; c.style.animation='fadeUp .4s ease forwards'; }
+      else c.classList.add('hide');
+    });
+  }));
+}
+
+/* ============================================================
+   EVENT 1 — BUTTON CLICK (Favourites)
+   ============================================================ */
+let favs={};
+function initFavourites(){
+  document.addEventListener('click', e=>{
+    const b=e.target.closest('.heart-btn');
+    if(!b) return;
+    const id=b.dataset.id, name=b.dataset.name, price=b.dataset.price, img=b.dataset.img;
+    if(favs[id]){ delete favs[id]; toast(`Removed "${name}" from Favourites`); }
+    else { favs[id]={id,name,price,img}; b.classList.add('pop'); setTimeout(()=>b.classList.remove('pop'),380); toast(`Added "${name}" to Favourites ♡`); }
+    syncHearts(); updateBadge(); renderFavs();
+  });
+}
+function syncHearts(){ qa('.heart-btn').forEach(b=>b.classList.toggle('active',!!favs[b.dataset.id])); }
+function updateBadge(){
+  const n=Object.keys(favs).length;
+  const badge=$('favBadge'); badge.textContent=n;
+  badge.classList.add('pop'); setTimeout(()=>badge.classList.remove('pop'),220);
+}
+function renderFavs(){
+  const grid=$('favGrid'); const empty=$('favEmpty');
+  qa('.fav-card',grid).forEach(el=>el.remove());
+  const items=Object.values(favs);
+  empty.style.display=items.length?'none':'flex';
+  items.forEach(item=>{
+    const card=document.createElement('div'); card.className='fav-card';
+    card.innerHTML=`<img src="${item.img}" alt="${item.name}" loading="lazy"/><div class="fav-info"><h4>${item.name}</h4><p class="fav-price">${item.price}</p><button class="btn-rem" data-rid="${item.id}">✕ &nbsp;Remove</button></div>`;
+    card.querySelector('.btn-rem').addEventListener('click',()=>{ delete favs[item.id]; card.remove(); syncHearts(); updateBadge(); renderFavs(); toast(`Removed "${item.name}"`); });
+    grid.appendChild(card);
+  });
+}
+
+/* ============================================================
+   EVENT 8 — VIDEO EVENTS
+   ============================================================ */
+function initVideo(){
+  const vid=$('mainVid'), pBtn=$('playBtn'), iPlay=$('iPlay'), iPause=$('iPause');
+  const mBtn=$('muteBtn'), track=$('vcTrack'), fill=$('vcFill'), time=$('vcTime'), fsBtn=$('fsBtn'), stat=$('vidStat');
+  if(!vid) return;
+
+  const showStat=(msg,ms=2000)=>{ stat.textContent=msg; stat.classList.add('on'); clearTimeout(stat._t); stat._t=setTimeout(()=>stat.classList.remove('on'),ms); };
+  const fmt=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+  const setUI=p=>{ iPlay.style.display=p?'none':''; iPause.style.display=p?'':'none'; };
+
+  vid.addEventListener('play',      ()=>{ setUI(true);  showStat('▶  Playing'); });
+  vid.addEventListener('pause',     ()=>{ setUI(false); showStat('⏸  Paused'); });
+  vid.addEventListener('ended',     ()=>{ setUI(false); fill.style.width='0%'; showStat('⏹  Film ended — Thank you'); });
+  vid.addEventListener('loadeddata',()=> showStat('✓  Film ready'));
+  vid.addEventListener('error',     ()=> showStat('⚠  Video unavailable'));
+  vid.addEventListener('timeupdate',()=>{ if(!vid.duration) return; fill.style.width=((vid.currentTime/vid.duration)*100)+'%'; time.textContent=fmt(vid.currentTime); });
+
+  const toggle=()=>vid.paused?vid.play():vid.pause();
+  vid.addEventListener('click', toggle);
+  pBtn.addEventListener('click', toggle);
+  mBtn.addEventListener('click',()=>{ vid.muted=!vid.muted; mBtn.style.opacity=vid.muted?'.35':'1'; showStat(vid.muted?'🔇  Muted':'🔊  Unmuted'); });
+  track.addEventListener('click',e=>{ if(!vid.duration) return; const r=track.getBoundingClientRect(); vid.currentTime=((e.clientX-r.left)/r.width)*vid.duration; });
+  fsBtn.addEventListener('click',()=>{ document.fullscreenElement?document.exitFullscreen():vid.requestFullscreen?.(); });
+  window._vidToggle=toggle;
+}
+
+/* ============================================================
+   EVENT 1 — BUTTON CLICK (Modal)
+   ============================================================ */
+function initModal(){
+  const ov=$('modalOv'), bd=$('modalBd'), mx=$('modalX');
+  const open=id=>{
+    const w=WD[id]; if(!w) return;
+    const specs=Object.entries(w.specs).map(([k,v])=>`<div class="sp"><strong>${k}</strong><span>${v}</span></div>`).join('');
+    bd.innerHTML=`<img class="modal-img" src="${w.img}" alt="${w.name}"/><div class="modal-det"><p class="modal-cat">${w.cat}</p><h3 class="modal-name">${w.name}</h3><p class="modal-ref">${w.ref}</p><div class="modal-rule"></div><p class="modal-desc">${w.desc}</p><div class="modal-specs">${specs}</div><p class="modal-price">${w.price}</p><a href="#contact" class="btn-pink" id="mEnq">Enquire Now</a></div>`;
+    ov.classList.add('on'); document.body.style.overflow='hidden';
+    $('mEnq')?.addEventListener('click', close);
+  };
+  const close=()=>{ ov.classList.remove('on'); document.body.style.overflow=''; };
+  document.addEventListener('click',e=>{ const b=e.target.closest('.btn-qv'); if(b) open(b.dataset.id); });
+  mx.addEventListener('click', close);
+  ov.addEventListener('click',e=>{ if(e.target===ov) close(); });
+  window._modalClose=close; window._modalOpen=()=>ov.classList.contains('on');
+}
+
+/* ============================================================
+   EVENT 3 — FORM SUBMISSION
+   ============================================================ */
+function initForm(){
+  const form=$('cForm'), fN=$('cN'), fE=$('cE'), fM=$('cM'), btnTxt=$('cBtnTxt'), ok=$('cOk');
+  if(!form) return;
+
+  fN.addEventListener('blur', vN); fE.addEventListener('blur', vE); fM.addEventListener('blur', vMsg);
+  fN.addEventListener('input',()=>{ if(fN.value.trim().length>1){ fN.classList.replace('err','ok'); $('cNerr').textContent=''; } });
+  fE.addEventListener('input',()=>{ if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fE.value)){ fE.classList.replace('err','ok'); $('cEerr').textContent=''; } });
+
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const valid = vN() & vE() & vMsg();
+    if(!valid){ shake(form); return; }
+    btnTxt.textContent='Sending…';
+    setTimeout(()=>{ form.reset(); qa('input,textarea',form).forEach(el=>el.classList.remove('ok','err')); btnTxt.textContent='Send Enquiry'; ok.style.display='block'; setTimeout(()=>ok.style.display='none',5500); },1800);
+  });
+
+  function mark(el,c){ el.classList.remove('err','ok'); el.classList.add(c); }
+  function vN(){ if(fN.value.trim().length<2){ mark(fN,'err'); $('cNerr').textContent='Please enter your full name.'; return false; } mark(fN,'ok'); $('cNerr').textContent=''; return true; }
+  function vE(){ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fE.value)){ mark(fE,'err'); $('cEerr').textContent='Please enter a valid email.'; return false; } mark(fE,'ok'); $('cEerr').textContent=''; return true; }
+  function vMsg(){ if(fM.value.trim().length<10){ mark(fM,'err'); $('cMerr').textContent='Please write at least 10 characters.'; return false; } mark(fM,'ok'); $('cMerr').textContent=''; return true; }
+  function shake(el){ [8,-8,5,-5,0].forEach((x,i)=>setTimeout(()=>el.style.transform=`translateX(${x}px)`,i*60)); }
+}
+
+/* ============================================================
+   EVENT 1 — BUTTON CLICK (Scroll-top)
+   ============================================================ */
+function initScrollTop(){
+  const btn=$('topBtn');
+  window.addEventListener('scroll',()=>btn.classList.toggle('show',window.scrollY>480),{passive:true});
+  btn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+}
+
+/* ============================================================
+   EVENT 2 — KEYBOARD
+   ============================================================ */
+function initKeyboard(){
+  document.addEventListener('keydown',e=>{
+    const inField=['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
+    if(e.key==='Escape'){
+      if(window._modalOpen?.()){ window._modalClose(); toast('ESC — Modal closed'); }
+      else if(window._sb?.isOpen()){ window._sb.close(); toast('ESC — Sidebar closed'); }
+      return;
+    }
+    if(inField) return;
+    switch(e.key){
+      case 'm':case 'M': window._sb?.isOpen()?window._sb.close():window._sb?.open(); toast('M — Menu toggled'); break;
+      case 'f':case 'F': document.getElementById('favs')?.scrollIntoView({behavior:'smooth'}); toast('F — Jumped to Favourites'); break;
+      case 'c':case 'C': document.getElementById('coll')?.scrollIntoView({behavior:'smooth'}); toast('C — Jumped to Collection'); break;
+      case ' ': e.preventDefault(); window._vidToggle?.(); toast('Space — Video toggled'); break;
+      case '?': $('kbPanel').classList.toggle('on'); break;
+      case 'ArrowUp': e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); toast('↑ — Back to top'); break;
+    }
+  });
+}
+
+/* ============================================================
+   EVENT 5 — WINDOW RESIZE
+   ============================================================ */
+function initWindowResize(){
+  const n=$('rNotice'); let t;
+  window.addEventListener('resize',()=>{
+    n.textContent=`${window.innerWidth} × ${window.innerHeight} px`;
+    n.classList.add('on'); clearTimeout(t); t=setTimeout(()=>n.classList.remove('on'),1600);
+    qa('.sr').forEach(el=>{ if(el.getBoundingClientRect().top<window.innerHeight-70) el.classList.add('show'); });
+  });
+}
+
+/* KB Panel close button */
+function initKbPanel(){ $('kbX')?.addEventListener('click',()=>$('kbPanel').classList.remove('on')); }
+
+/* Toast */
+function toast(msg){ const el=$('toast'); el.textContent=msg; el.classList.add('on'); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove('on'),2300); }
+
+/* Live Geneva clock in footer */
+function initClock(){
+  const p=n=>String(n).padStart(2,'0');
+  setInterval(()=>{
+    const el=$('ftClock'); if(!el) return;
+    if(!el._o) el._o=el.textContent;
+    const cet=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Zurich'}));
+    el.textContent=Math.floor(Date.now()/5000)%2===0?`Geneva — ${p(cet.getHours())}:${p(cet.getMinutes())}:${p(cet.getSeconds())} CET`:el._o;
+  },1000);
+}
+</script>
+</body>
+</html>
